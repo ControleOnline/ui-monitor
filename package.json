@@ -1,0 +1,19 @@
+{
+  "name": "@controleonline/ui-monitor",
+  "version": "1.0.0",
+  "author": "ControleOnline",
+  "description": "ControleOnline public status page (React)",
+  "license": "MIT",
+  "main": "src/react/index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ControleOnline/ui-monitor"
+  },
+  "bugs": "",
+  "homepage": "https://www.controleonline.com/devs/plugins",
+  "dependencies": {
+    "@controleonline/ui-common": "1.2.148",
+    "@controleonline/ui-layout": "1.0.23"
+  }
+}
