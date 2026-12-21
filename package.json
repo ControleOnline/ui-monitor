@@ -1,6 +1,6 @@
 {
   "name": "@controleonline/ui-monitor",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "ControleOnline",
   "description": "ControleOnline public status page (React)",
   "license": "MIT",
@@ -13,7 +13,7 @@
   "bugs": "",
   "homepage": "https://www.controleonline.com/devs/plugins",
   "dependencies": {
-    "@controleonline/ui-common": "1.2.148",
-    "@controleonline/ui-layout": "1.0.23"
+    "@controleonline/ui-common": "*",
+    "@controleonline/ui-layout": "*"
   }
 }
