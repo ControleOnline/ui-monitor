@@ -10,7 +10,7 @@ const monitorRoutes = [
       headerBackVisible: false,
       showBottomToolBar: false,
       showCompanyFilter: false,
-      title: "Status dos serviços",
+      title: "Situação dos serviços",
     },
   },
 ];
