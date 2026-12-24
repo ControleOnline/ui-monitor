@@ -1,0 +1,21 @@
+{
+  "version": "0.0.1",
+  "rc": 1,
+  "branch": "rc/0.0.1-rc.1",
+  "baseMaster": "15549c599ff24bc6a778e0d6a4b38e07452092c2",
+  "baseTag": "v0.0.0",
+  "tasks": [
+    2
+  ],
+  "taskRepository": "ControleOnline/ui-monitor",
+  "frozen": true,
+  "repositories": {
+    "ControleOnline/ui-monitor": "c7e96c9de776e113c31a64e3084d77a93b876c63"
+  },
+  "sources": {
+    "task-2": "eace37e593cd8b0ea5f3ef0ba74b86f7c00f7a1f"
+  },
+  "validation": {
+    "rc1": "Pacote agents-brain-community#574 em lote (Kim 24/12): so a renomeacao agents-mcp -> agents-brain-community, sem mudanca de codigo."
+  }
+}
